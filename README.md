@@ -4,7 +4,7 @@
 >
 > 本项目是非官方的 ChatGPT 网页镜像与代理服务，不属于 OpenAI，也未获得 OpenAI 的授权、认可或账号安全保证。通过本项目登录可能触发额外验证、强制退出、会话失效、功能限制、临时冻结或永久封号。继续使用前，请确认你能够承担相关风险。
 
-# 目前学业繁忙，本项目暂停更新，请移步https://github.com/Jasa-Chi-Ray/chatgpt-mirror/
+# 本项目暂停更新，涉及的功能已迁移到这个项目https://github.com/Jasa-Chi-Ray/chatgpt-mirror/
 
 ## 项目说明
 
